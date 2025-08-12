@@ -1,2 +1,3 @@
 # git-understanding
-git lessons 
+git lessons
+author - Keshav Kumar
